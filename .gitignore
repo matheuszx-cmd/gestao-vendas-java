@@ -1,0 +1,8 @@
+conexao.local.properties
+.env*
+*.backup
+*.dump
+*.class
+build/
+.idea/
+.vscode/
